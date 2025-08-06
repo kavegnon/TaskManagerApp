@@ -1,0 +1,7 @@
+"""
+1- Structure du projet:
+MonGestionnaireTache/
+├── main.py       # Point d'entrée de l'application
+├── task.py       # Gestion des tâches (ajout, suppression, affichage)
+└── db.py         # Stockage simple des tâches (en mémoire ou fichier)
+"""
